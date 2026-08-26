@@ -1,0 +1,18 @@
+{
+  "model_name": "Logistic Regression",
+  "calibration": "sigmoid / Platt scaling",
+  "random_state": 42,
+  "threshold": 0.09000000000000001,
+  "false_negative_cost": 200,
+  "false_positive_cost": 20,
+  "optuna_trials": 60,
+  "optuna_best_cv_recall": 0.8387959866220737,
+  "test_recall_at_0_5": 0.8556149732620321,
+  "test_f1_at_0_5": 0.5920444033302498,
+  "test_roc_auc": 0.8174739724611847,
+  "test_brier_before_calibration": 0.2020173057832951,
+  "test_brier_after_calibration": 0.14761454125452958,
+  "business_cost_at_selected_threshold": 15840,
+  "recall_at_selected_threshold": 0.9652406417112299,
+  "precision_at_selected_threshold": 0.35288367546432065
+}
